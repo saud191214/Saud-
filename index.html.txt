@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern Apparel | Shop Shirts & Trousers</title>
+<style>
+/* CSS for Styling */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva,
+Verdana, sans-serif; }
+header { background: #222; color: white; padding: 1rem 5%; display: flex; justify-content:
+space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
+.hero { background: #f4f4f4; height: 60vh; display: flex; flex-direction: column; justify
+content: center; align-items: center; text-align: center; padding: 20px; }
+.hero h1 { font-size: 3rem; color: #222; margin-bottom: 10px; }
+.hero p { font-size: 1.2rem; color: #666; margin-bottom: 20px; }
+.btn { background: #ff4757; color: white; padding: 12px 30px; text-decoration: none; border
+radius: 5px; font-weight: bold; }
+.container { padding: 50px 5%; }
+.section-title { text-align: center; margin-bottom: 40px; font-size: 2rem; }
+/* Product Grid */
+.product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 30px; }
+.product-card { border: 1px solid #ddd; padding: 15px; border-radius: 8px; text-align: center;
+transition: 0.3s; }
+.product-card:hover { box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+.product-image { background: #e0e0e0; height: 200px; margin-bottom: 15px; border-radius:
+5px; display: flex; align-items: center; justify-content: center; color: #888; }
+.price { color: #ff4757; font-weight: bold; font-size: 1.2rem; margin: 10px 0; }
+footer { background: #222; color: white; text-align: center; padding: 20px; margin-top: 50px; }
+</style>
+</head>
+<body>
+<header>
+<div class="logo"><h2>APPAREL STORE</h2></div>
+<nav>
+<a href="#" style="color:white; text-decoration:none; margin-left:20px;">Home</a>
+<a href="#" style="color:white; text-decoration:none; margin-left:20px;">Shop</a>
+<a href="#" style="color:white; text-decoration:none; margin-left:20px;">Contact</a>
+</nav>
+</header>
+<section class="hero">
+<h1>Premium Collection</h1>
+<p>Quality Shirts & Trousers delivered to your doorstep.</p>
+<a href="#shop" class="btn">Shop Now</a>
+</section>
+<div class="container" id="shop">
+<h2 class="section-title">New Arrivals</h2>
+<div class="product-grid">
+<div class="product-card">
+<div class="product-image">Image of Shirt</div>
+<h3>Cotton Casual Shirt</h3>
+<p class="price">Rs. 1,500</p>
+<button style="width:100%; padding:10px; cursor:pointer;">Add to Cart</button>
+</div>
+<div class="product-card">
+<div class="product-image">Image of Trousers</div>
+<h3>Slim-Fit Chinos</h3>
+<p class="price">Rs. 2,200</p>
+<button style="width:100%; padding:10px; cursor:pointer;">Add to Cart</button>
+</div>
+<div class="product-card">
+<div class="product-image">Image of Shirt</div>
+<h3>Formal Dress Shirt</h3>
+<p class="price">Rs. 1,800</p>
+<button style="width:100%; padding:10px; cursor:pointer;">Add to Cart</button>
+</div>
+<div class="product-card">
+<div class="product-image">Image of Trousers</div>
+<h3>Cotton Cargo Trousers</h3>
+<p class="price">Rs. 2,500</p>
+<button style="width:100%; padding:10px; cursor:pointer;">Add to Cart</button>
+</div>
+</div>
+</div>
+<footer>
+<p>&copy; 2026 Your Clothing Brand. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
